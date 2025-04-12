@@ -35,7 +35,7 @@ public class OllamaController implements IAiService {
 
     /**
      * 流式接口
-     * http://localhost:8090/api/v1/ollama/generate_stream?model=deepseek-r1:1.5b&message=hi
+     * http://localhost:8090/api/v1/ollama/generate_stream?model=deepseek-r1:1.5b&message=hi..
      */
     @RequestMapping(value = "generate_stream",method = RequestMethod.GET)
     @Override
