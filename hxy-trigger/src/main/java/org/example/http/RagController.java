@@ -35,7 +35,7 @@ import java.util.List;
 @Slf4j
 @RestController
 @CrossOrigin("*")
-@RequestMapping("/api/v1/ollama/")
+@RequestMapping("/api/v1/rag/")
 public class RagController implements IRagService {
     @Resource
     private OllamaChatClient ollamaChatClient;

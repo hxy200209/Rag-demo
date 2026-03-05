@@ -6,7 +6,7 @@ spring:
     driver-class-name: org.postgresql.Driver
     username: postgres
     password: postgres
-    url: jdbc:postgresql://117.72.36.203:15432/ai-rag-knowledge
+    url: jdbc:postgresql://111.228.56.139:15432/ai-rag-knowledge
     type: com.zaxxer.hikari.HikariDataSource
     # hikari连接池配置
     hikari:
@@ -28,17 +28,24 @@ spring:
       connection-test-query: SELECT 1
   ai:
     ollama:
-      base-url: http://117.72.36.203:11434
+      base-url: http://111.228.56.139:11434
       embedding:
         options:
           num-batch: 512
         model: nomic-embed-text
 
+    openai:
+      base-url: https://apis.itedus.cn
+      api-key: sk-e9uQyvWJjKfLD42KD118A129210547519aD0D2D653B827B0
+      embedding-model: text-embedding-ada-002
+    rag:
+      embed: nomic-embed-text #nomic-embed-text、text-embedding-ada-002
+
 # Redis
 redis:
   sdk:
     config:
-      host: 117.72.36.203
+      host: 111.228.56.139
       port: 16379
       pool-size: 10
       min-idle-size: 5

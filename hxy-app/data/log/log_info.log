@@ -1,0 +1,17 @@
+26-03-06.00:00:47.496 [main            ] INFO  RagTest                - 模型调用完成
+26-03-06.00:00:47.496 [main            ] INFO  RagTest                - AI回答: <think>
+好，我现在需要回答关于“空间信息与数字技术专业”的专业代码的问题。首先，我应该仔细阅读提供的文档内容，找出相关信息。
+
+在提供的文档中，我发现“空间信息与数字技术专业-基本信息”部分列出了专业代码为080908T的学科代码，并且说明了该专业的性质和设置情况。
+
+接下来，我需要确定是否还有其他相关的关键词或信息可能影响到答案。例如，是否有关于该专业的研究方向、教学目标或其他专业设置的信息？从文档中并没有更多的细节来支持专业代码的唯一性，所以我只能基于已有的信息做出判断。
+
+此外，查看其他相关章节内容时，没有提供与专业代码相关的任何数据或提示，因此专业代码是080908T是最准确的信息来源。
+
+最后，确认是否在“福建农林大学资源与环境学院-办学特色”中提到过专业的代码，发现确实有，所以这个信息可以作为补充。
+</think>
+
+空间信息与数字技术的专业代码是080908T。
+26-03-06.00:00:47.638 [main            ] INFO  RagTest                - 完整响应: {"metadata":{"promptMetadata":{},"rateLimit":{"requestsLimit":0,"requestsRemaining":0,"requestsReset":{"nano":0,"negative":false,"seconds":0,"units":["SECONDS","NANOS"],"zero":true},"tokensLimit":0,"tokensRemaining":0,"tokensReset":{"$ref":"$.metadata.rateLimit.requestsReset"}},"usage":{"generationTokens":0,"promptTokens":0,"totalTokens":0}},"result":{"metadata":{"contentFilterMetadata":{"generationTokens":223,"promptTokens":1543,"totalTokens":1766},"finishReason":"unknown"},"output":{"content":"<think>\n好，我现在需要回答关于“空间信息与数字技术专业”的专业代码的问题。首先，我应该仔细阅读提供的文档内容，找出相关信息。\n\n在提供的文档中，我发现“空间信息与数字技术专业-基本信息”部分列出了专业代码为080908T的学科代码，并且说明了该专业的性质和设置情况。\n\n接下来，我需要确定是否还有其他相关的关键词或信息可能影响到答案。例如，是否有关于该专业的研究方向、教学目标或其他专业设置的信息？从文档中并没有更多的细节来支持专业代码的唯一性，所以我只能基于已有的信息做出判断。\n\n此外，查看其他相关章节内容时，没有提供与专业代码相关的任何数据或提示，因此专业代码是080908T是最准确的信息来源。\n\n最后，确认是否在“福建农林大学资源与环境学院-办学特色”中提到过专业的代码，发现确实有，所以这个信息可以作为补充。\n</think>\n\n空间信息与数字技术的专业代码是080908T。","media":[],"messageType":"ASSISTANT","properties":{}}},"results":[{"$ref":"$.metadata.rateLimit.result"}]}
+26-03-06.00:00:47.660 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown initiated...
+26-03-06.00:00:47.662 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariCP - Shutdown completed.
